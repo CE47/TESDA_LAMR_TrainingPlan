@@ -10,11 +10,11 @@ Open the landing page: https://ce47.github.io/TESDA_LAMR_TrainingPlan/ and pick 
 
 | Qualification | Hours | Generator |
 |---|---|---|
+| Generative Artificial Intelligence Level III | 40 | https://ce47.github.io/TESDA_LAMR_TrainingPlan/GenerativeAI/ |
+| Cyber Risk Assessment Level III | 84 | https://ce47.github.io/TESDA_LAMR_TrainingPlan/CyberRiskAssessment/ |
 | Artificial Intelligence (AI) Prompting for Automation Level III | 90 | https://ce47.github.io/TESDA_LAMR_TrainingPlan/AIPromptingForAutomation/ |
 | Cyber Threat Intelligence Analysis Level III | 92 | https://ce47.github.io/TESDA_LAMR_TrainingPlan/CTIA/ |
-| Cyber Risk Assessment Level III | 84 | https://ce47.github.io/TESDA_LAMR_TrainingPlan/CyberRiskAssessment/ |
 | Data Collection and Annotation Level II | 110 | https://ce47.github.io/TESDA_LAMR_TrainingPlan/DataCollectionAndAnnotation/ |
-| Generative Artificial Intelligence Level III | 40 | https://ce47.github.io/TESDA_LAMR_TrainingPlan/GenerativeAI/ |
 | Machine Learning Model Development Level III | 114 | https://ce47.github.io/TESDA_LAMR_TrainingPlan/MachineLearningModelDevelopment/ |
 
 In a generator:
