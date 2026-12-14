@@ -1,0 +1,17 @@
+:root { --ink:#1b1f24; --muted:#5b6570; --line:#d5dbe1; --accent:#1f3864; --bg:#f5f7fa; }
+* { box-sizing: border-box; }
+body { margin:0; font:15px/1.5 system-ui, -apple-system, "Segoe UI", Arial, sans-serif; color:var(--ink); background:var(--bg); }
+header { background:var(--accent); color:#fff; padding:28px max(16px, calc((100% - 1000px)/2)); }
+header h1 { margin:0 0 6px; font-size:26px; }
+header p { margin:0; opacity:.9; max-width:640px; }
+main { max-width:1000px; margin:0 auto; padding:20px 16px; }
+.cards { list-style:none; margin:0; padding:0; display:grid; grid-template-columns:repeat(auto-fit, minmax(290px, 1fr)); gap:16px; }
+.cards li { background:#fff; border:1px solid var(--line); border-radius:8px; padding:18px; display:flex; flex-direction:column; }
+.cards h2 { margin:0 0 6px; font-size:17px; line-height:1.3; }
+.meta { margin:0 0 16px; color:var(--muted); font-size:13px; }
+.open { margin-top:auto; align-self:flex-start; background:var(--accent); color:#fff; text-decoration:none; padding:8px 16px; border-radius:6px; font-size:14px; }
+.open:hover, .open:focus { background:#16294d; }
+.how { background:#fff; border:1px solid var(--line); border-radius:8px; padding:16px 20px; margin-top:20px; }
+.how h2 { margin:0 0 8px; font-size:17px; }
+.how p { color:var(--muted); margin-bottom:0; }
+footer { text-align:center; color:var(--muted); font-size:13px; padding:16px 16px 28px; }
